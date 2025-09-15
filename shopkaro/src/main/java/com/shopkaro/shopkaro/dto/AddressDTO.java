@@ -1,5 +1,8 @@
 package com.shopkaro.shopkaro.dto;
 
+import lombok.Data;
+
+@Data
 public class AddressDTO {
 
     private String street;

@@ -1,4 +1,4 @@
-package com.shopkaro.shopkaro;
+package com.shopkaro.shopkaro.config;
 
 import org.modelmapper.ModelMapper;
 import org.springframework.context.annotation.Bean;

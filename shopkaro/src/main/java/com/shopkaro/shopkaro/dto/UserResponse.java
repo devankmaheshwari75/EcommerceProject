@@ -12,6 +12,6 @@ public class UserResponse {
     private String email;
     private String phone;
     private UserRole role;
-    private Address address;
+    private AddressDTO address;
 
 }
